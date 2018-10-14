@@ -1,3 +1,4 @@
+__First to let you know, I will write down some content in german to collect the main structure of this project.__
 
 Unsere Immobilie wurde 1968 als Doppelhaushälfte an die bereits vorhandene Immobilie angebaut.
 
