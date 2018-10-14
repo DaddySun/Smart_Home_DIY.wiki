@@ -5,7 +5,7 @@ Unsere Immobilie wurde 1968 als Doppelhaushälfte an die bereits vorhandene Immo
 
 Unsere Anforderungen an die Sanierung waren Energieeffizienz und technische Modernisierung.
 
-Weitere Infos über die technische Umsetzung der Heizungsanlage befinden sich im Dokument Heizungsinstallation_Pre-SmartHome.
+Weitere Infos über die technische Umsetzung der Heizungsanlage befinden sich im Dokument [Heizungsinstallation vor der Smartiesierung](https://github.com/DaddySun/Smart_Home_DIY/blob/master/Heizungsinstallation%20vor%20SmartHome).
 
 Die Erweiterung zum SmartHome setzte 2016 ein und geht schrittweise voran.
 
