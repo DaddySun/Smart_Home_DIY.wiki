@@ -10,7 +10,7 @@ Weitere Infos über die technische Umsetzung der Heizungsanlage befinden sich im
 
 Die Erweiterung zum SmartHome setzte 2016 ein und geht schrittweise voran.
 
-Die Priorität der anschliessenden Heimautomstisierung liegt dabei stets auf Ausfallsicherheit, außerdem auf leichte Bedienung durch die Mitbewohner (der berühmte WifeAcceptanceFactor).
+Die Priorität der anschliessenden Heimautomatisierung liegt dabei stets auf Ausfallsicherheit, außerdem auf leichte Bedienung durch die Mitbewohner (der berühmte WifeAcceptanceFactor).
 
 Selbst ohne Internetverbindung soll die Funktion, Sicherheit und der Komfort weiterhin möglich sein.
 
